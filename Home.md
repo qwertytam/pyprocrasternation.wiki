@@ -57,3 +57,6 @@ for vfile in paths:
     cv.imwrite(path + "/sharp_images/" + str(im_idx)+ ".JPG",m)
     im_idx += 1
 ```
+
+## Mapping
+- Leafmap https://twitter.com/giswqs/status/1674055017219735552  https://github.com/opengeos/leafmap  https://leafmap.org/
